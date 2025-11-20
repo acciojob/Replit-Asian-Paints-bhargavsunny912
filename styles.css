@@ -1,1 +1,13 @@
 /*  your css code here. If applicable */
+#grid-container{
+    display: grid;
+            grid-template-columns:repeat(3,1fr);
+            grid-template-rows: repeat(3,1fr);
+            height: 300px;
+            width: 300px;
+            margin: auto;
+            border:1px solid black;
+        }
+        #grid-container div{
+            border: 1px solid black;
+        }
